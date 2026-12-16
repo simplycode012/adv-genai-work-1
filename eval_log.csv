@@ -1,0 +1,4 @@
+cases,category,urgency,both,errors,prompt,cases_file,seconds_each
+20,20,17,17,0,classify_v4.txt,golden.csv,3.94
+20,20,18,18,0,classify_v4.txt,golden.csv,3.79
+20,20,17,17,0,classify_v5.txt,golden.csv,3.95
